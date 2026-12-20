@@ -40,11 +40,11 @@
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
       gap:24px 6%;
       align-items:center;
-      min-height:clamp(560px, 48vw, 720px);
+      min-height:max(24vw, clamp(560px, 48vw, 720px));
       padding:64px max(6%,(100% - 1140px)/2);
       color:white;
       background:linear-gradient(90deg,#150b0475,#140b06cf 52%,#140b06ed),
-                 url("images/半透明背景.jpg") center 37% / cover;
+                 url("images/半透明背景.jpg") left top / cover no-repeat;
     }
     nav .brand { display:block; width:108px; min-height:0 }
     .cta { display:inline-flex; gap:28px; align-items:center; background:var(--gold); color:#201a10; padding:10px 24px; font-weight:800; border-radius:6px }
@@ -95,9 +95,9 @@
         justify-items:center;
         gap:26px;
         min-height:0;
-        padding:80px 6% 46px;
-        background:linear-gradient(#160c053d,#160c05bd 30%,#140a06ed 90%),
-                   url("images/半透明背景.jpg") 61% top / cover;
+        padding:42vw 6% 46px;
+        background:linear-gradient(#160c051a 0, #160c0540 24vw, #140a06df 42vw, #140a06 88vw),
+                   url("images/半透明背景.jpg") left top / 125% auto no-repeat #140a06;
       }
       .story { text-align:center }
       .story h2 { font-size:clamp(23px,6.7vw,32px); margin-bottom:18px; letter-spacing:.01em }
