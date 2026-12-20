@@ -6,7 +6,9 @@
   <title>一心牛排｜嘉義吳鳳北路・台式鐵板排餐</title>
   <meta name="description" content="嘉義一心牛排，厚片沙朗、雞排與雙拼排餐，內用免費供應玉米濃湯、羅宋湯和紅茶。查看菜單、營業時間與交通位置。">
   <meta name="theme-color" content="#211e19">
-  <link rel="icon" href="images/網站小圖標-品牌橘.png">
+  <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/網站小圖標-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <style>
     :root { --ink:#211e19; --paper:#faf7ef; --accent:#bd3a16; --gold:#ffce47; }
     * { box-sizing:border-box }
@@ -136,8 +138,8 @@
           <h3>厚牛<span>＋</span>雞排</h3>
           <a href="#menu">查看菜單 ↓</a>
         </div>
-        <video width="540" height="960" data-src="videos/厚牛+雞排.mp4"
-               aria-label="厚牛加雞排" controls muted loop playsinline preload="none"></video>
+        <video width="540" height="960" src="videos/厚牛雞排.mp4"
+               aria-label="厚牛加雞排" controls muted loop playsinline preload="metadata"></video>
       </article>
     </section>
     <section id="menu">
@@ -195,7 +197,6 @@
           video.pause();
           continue;
         }
-        if (!video.hasAttribute('src')) video.src = video.dataset.src;
         video.muted = true;
         if (matchMedia("(prefers-reduced-motion: reduce)").matches) continue;
         video.play().catch(error => {
